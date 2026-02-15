@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Варданян Марианна — Category Manager</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+body { background: linear-gradient(135deg,#f6f7ff,#ffffff); color:#1a1a1a; line-height:1.6; }
+
+/* Контейнер */
+.container { max-width:1100px; margin:0 auto; padding:40px 20px 80px; }
+
+/* HERO */
+.hero { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:30px; padding:50px 20px; background: linear-gradient(135deg,#f0f4ff,#d6e0ff); border-radius:24px; box-shadow:0 20px 45px rgba(90,83,255,0.15);}
+.hero img { width:220px; height:220px; border-radius:24px; object-fit:cover; box-shadow:0 15px 35px rgba(90,83,255,0.3); }
+.hero-text { max-width:600px; text-align:left; }
+.hero h1 { font-size:48px; margin-bottom:10px; letter-spacing:-1px; }
+.hero h2 { font-size:22px; font-weight:400; color:#555; margin-bottom:20px; }
+.hero p { font-size:18px; color:#444; margin-bottom:25px; }
+
+/* Кнопка Telegram */
+.btn { display:inline-block; padding:14px 26px; background: linear-gradient(135deg,#5a53ff,#937eff); color:white; text-decoration:none; border-radius:12px; font-weight:600; box-shadow:0 10px 25px rgba(90,83,255,0.45); transition: all 0.25s ease;}
+.btn:hover { transform:translateY(-3px); box-shadow:0 14px 30px rgba(90,83,255,0.55); }
+
+/* SECTIONS */
+section { margin-top:70px; }
+h3 { font-size:28px; margin-bottom:25px; }
+.line { width:60px; height:4px; background:#5a53ff; border-radius:10px; margin-bottom:20px; }
+
+/* Карточки */
+.card { background: linear-gradient(145deg,#fef9ff,#f0edff); border-radius:18px; padding:25px; box-shadow:0 10px 30px rgba(90,83,255,0.08); margin-bottom:20px; transition:.3s;}
+.card:hover { transform:translateY(-4px); box-shadow:0 14px 35px rgba(90,83,255,0.15); }
+
+/* Списки */
+ul { padding-left:20px; }
+li { margin-bottom:10px; }
+
+/* НАВЫКИ */
+.skills { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:15px; }
+.skill { background: linear-gradient(135deg,#fef9ff,#f0edff); border-radius:14px; padding:18px; text-align:center; font-weight:500; box-shadow:0 5px 20px rgba(90,83,255,0.05); transition:.3s; }
+.skill:hover { transform:translateY(-4px); background: linear-gradient(135deg,#e0d7ff,#cbbfff); }
+
+/* WOW ЦИФРЫ */
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; margin-top:20px; }
+.stat { background: linear-gradient(135deg,#f9f5ff,#e6e0ff); border-radius:18px; padding:20px; text-align:center; box-shadow:0 6px 20px rgba(90,83,255,0.15); transition:.3s; }
+.stat:hover { transform:translateY(-5px); box-shadow:0 10px 25px rgba(90,83,255,0.25); }
+.stat-number { font-size:28px; font-weight:700; color:#5a53ff; }
+
+/* Акцент */
+.highlight { color:#5a53ff; font-weight:600; }
+
+/* Footer */
+.footer { text-align:center; margin-top:70px; color:#666; }
+
+/* MOBILE */
+@media(max-width:760px){
+  .hero { flex-direction:column; text-align:center; }
+  .hero-text { text-align:center; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="photo.jpg" alt="Марианна">
+    <div class="hero-text">
+      <h1>Варданян Марианна</h1>
+      <h2>Junior Category Manager</h2>
+      <p>
+        Я развиваюсь в менеджменте и люблю превращать аналитику в решения, которые помогают бизнесу расти.
+        Постоянно ищу пути становиться лучше — именно поэтому создала этот сайт.
+      </p>
+      <a href="https://t.me/world_lover_enjoyer" class="btn" target="_blank">Связаться со мной</a>
+    </div>
+  </section>
+
+  <!-- ЦИФРЫ -->
+  <section>
+    <h3>Коротко в цифрах</h3>
+    <div class="line"></div>
+    <div class="stats">
+      <div class="stat"><div class="stat-number">8+</div> месяцев опыта</div>
+      <div class="stat"><div class="stat-number">10+</div> поставщиков</div>
+      <div class="stat"><div class="stat-number">100+</div> товарных позиций</div>
+    </div>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section>
+    <h3>Обо мне</h3>
+    <div class="line"></div>
+    <div class="card">
+      Специалист в области категорийного менеджмента с опытом управления ассортиментом,
+      аналитики продаж и взаимодействия с поставщиками. Мне нравится работать на стыке
+      стратегии, данных и командной коммуникации, превращая идеи в реальные результаты.
+    </div>
+  </section>
+
+  <!-- ОПЫТ -->
+  <section>
+    <h3>Опыт</h3>
+    <div class="line"></div>
+    <div class="card">
+      <p><span class="highlight">Младший категорийный менеджер</span> — июль 2025 — настоящее время</p>
+      <ul>
+        <li>Формирование и оптимизация ассортимента на основе стратегии продаж</li>
+        <li>Анализ товарных позиций, продаж и маржинальности</li>
+        <li>Ведение переговоров с поставщиками и согласование условий</li>
+        <li>Планирование закупок и контроль поставок</li>
+        <li>Работа с кросс-функциональными командами и подготовка отчетности</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- НАВЫКИ -->
+  <section>
+    <h3>Навыки</h3>
+    <div class="line"></div>
+    <div class="skills">
+      <div class="skill">MS Excel — Advanced</div>
+      <div class="skill">Анализ рынка</div>
+      <div class="skill">Переговоры</div>
+      <div class="skill">Планирование закупок</div>
+      <div class="skill">Ведение отчётности</div>
+      <div class="skill">Многозадачность & внимание к деталям</div>
+      <div class="skill">English</div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section>
+    <h3>Контакты</h3>
+    <div class="line"></div>
+    <div class="card">
+      <p>Email: hdodoks@email.com</p>
+      <p>Telegram: <a href="https://t.me/world_lover_enjoyer" target="_blank">@world_lover_enjoyer</a></p>
+    </div>
+  </section>
+
+  <div class="footer">
+    © 2026 Варданян Марианна
+  </div>
+
+</div>
+
+</body>
+</html>
+
